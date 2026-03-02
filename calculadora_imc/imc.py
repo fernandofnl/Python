@@ -15,3 +15,14 @@ peso = float(input("Digite o valor do peso em quilos(Kg): "))
 
 imc = calcular_imc(altura, peso)
 print(f"O valor do IMC é: {imc:.2f}")
+
+if imc < 19.1:
+    print("Abaixo do peso")
+elif imc >= 19.1 and imc <= 25.8:
+    print("Peso normal")
+elif imc >= 25.9 and imc <= 27.3:
+    print("Um pouco acima do peso")
+elif imc >= 27.4 and imc <= 32.3:
+    print("Acima do peso")
+elif imc >= 32.4:
+    print("Obesidade")
