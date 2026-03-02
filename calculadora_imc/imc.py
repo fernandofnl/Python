@@ -1,3 +1,11 @@
+# Tabela de IMC:
+# Abaixo de 19.1: Abaixo do Peso
+# Entre 19.1 e 25.8: Peso normal
+# Entro 25.9 e 27.3: Pouco acima do peso
+# Entre 27.4 e 32.3: Acima do peso
+# Acima de 32.4: Obesidade
+# Fórmula do IMC: Peso / (altura * altura)
+
 def calcular_imc(altura, peso):
     resultado = peso / (altura * altura)
     return resultado
